@@ -1,0 +1,10 @@
+{"adresse": "https://autismus-adhs-alltag.de", "name": "Autismus & ADHS – Erfahrungswissen für Eltern", "sprache": "de",
+ "beschreibung": "Echte Alltagserfahrungen einer Familie mit einem Kind mit Autismus und ADHS: Routinen, Meltdowns, Schule, Schlaf, Geschwister und Hilfe für Eltern – keine Theorie, sondern gelebte Praxis.",
+ "ueber_uns": "/ueberuns.html",
+ "autoren": [{"id": "paul", "name": "Paul", "beruf": "Fachkrankenpfleger für Intensiv- und Anästhesiepflege, Vater eines Kindes mit Autismus und ADHS"},
+             {"id": "elisabeth", "name": "Elisabeth", "beruf": "Grundschullehrerin, Mutter eines Kindes mit Autismus und ADHS"}],
+ "themen": ["Autismus im Familienalltag", "ADHS bei Kindern", "Meltdowns", "Routinen und Struktur", "Autismus und Schule", "Nachteilsausgleich", "Geschwisterkinder"],
+ "zielgruppe": "Eltern von Kindern mit Autismus oder ADHS",
+ "alle_seiten": "Alle Seiten (automatisch erstellt, Stand",
+ "gruppen": {"alltag": "Alltag mit Autismus und ADHS", "schule": "Schule", "eltern": "Für Eltern selbst", "soziales": "Soziales Miteinander",
+             "hobbys": "Freizeit und Hobbys", "leseproben": "Leseproben", "alltags-helfer-finder": "Alltags-Helfer-Finder", "": "Weitere Seiten"}}
