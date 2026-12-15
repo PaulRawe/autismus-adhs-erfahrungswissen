@@ -13,54 +13,57 @@ Die Seite ersetzt keine Diagnose oder Therapie. Sie zeigt, was im Familienalltag
 - [Über uns](https://autismus-adhs-alltag.de/ueberuns.html)
 - Arbeitsblätter für die Grundschule, auch reizarm: [Lernolotl Creator](https://creator.lernolotl.de/fuer/eltern/lernen-mit-adhs-autismus/)
 
-## Alle Seiten (automatisch erstellt, Stand (2026-12-12)
+## Alle Seiten (automatisch erstellt, Stand (2026-12-15)
 
 ### Alltag mit Autismus und ADHS
 
-- [Anziehen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/anziehen.html): Wie wir das Anziehen bei Autismus und ADHS strukturieren: Klapppläne, feste Reihenfolgen und viel Zeit für weniger Stress.
-- [Essen strukturieren – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/essen.html): Wie wir das Essen bei Autismus und ADHS strukturieren: klare Ankündigungen, feste Abläufe und weniger Stress für alle.
-- [Medienzeiten – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/medien.html): Medienzeiten bei Autismus: zwischen pädagogischem Anspruch und dem, was Finn wirklich hilft. Ehrliche Einblicke in unseren Alltag.
-- [Meltdowns verstehen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/meltdown.html): Meltdowns bei Autismus verstehen: Unterschied zu Shutdowns, Frühwarnzeichen erkennen und Rückzugsorte schaffen für weniger Eskalation.
-- [Morgenroutine – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/morgenroutine.html): Wie wir die Morgenroutine bei Autismus und ADHS strukturieren: feste Abläufe, gleiches Frühstück und weniger Stress am Morgen.
-- [Nachmittagsroutine – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/nachmittag.html): Wie wir die Nachmittagsroutine bei Autismus und ADHS strukturieren: feste Zeiten, Ruhephasen und Lärmampel für einen entspannten Abend.
-- [Rückzugsorte zuhause – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/rueckzug.html): Wie wir einen sicheren Rückzugsort für Finn geschaffen haben: Schutz vor Reizen, klare Abgrenzung und Selbstregulation bei Autismus.
-- [Schlaf vorbereiten – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/schlafen.html): Wie wir das Schlafengehen bei Autismus und ADHS strukturieren: feste Abläufe, klare Zuständigkeiten und weniger Stress für alle.
-- [Umgang mit Schlafproblemen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/nacht.html): Schlafprobleme bei Autismus: ehrliche Einblicke, warum das Elternbett nicht half und wie Akzeptanz manchmal wichtiger ist als Optimierung.
-- [Übergänge meistern – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/alltag/uebergaenge.html): Wie wir Übergänge bei Autismus und ADHS strukturieren: klare Ankündigungen, Timer und Tagesabläufe für weniger Stress.
+- [Autismus und Essen: wählerisches Kind ohne Druck begleiten](https://autismus-adhs-alltag.de/alltag/essen.html): Dein Kind isst nur wenige Dinge? Wie wir Essen bei Autismus und ADHS ohne Druck gestalten: Ankündigungen, feste Abläufe, Neues nur in sicheren Momenten.
+- [Autismus und Schlafprobleme: Wenn das Kind nachts wach ist](https://autismus-adhs-alltag.de/alltag/nacht.html): Dein Kind wacht nachts auf und kommt nicht zur Ruhe? Unsere ehrliche Erfahrung mit Schlafproblemen bei Autismus – und warum Akzeptanz mehr half.
+- [Einschlafen bei Autismus und ADHS: unser Abendritual](https://autismus-adhs-alltag.de/alltag/schlafen.html): Abends wird es jedes Mal schwierig? So bereiten wir das Schlafengehen bei Autismus und ADHS vor: gleiche Reihenfolge, klare Zuständigkeiten, kein Verhandeln.
+- [Kind mit Autismus will sich nicht anziehen – was uns hilft](https://autismus-adhs-alltag.de/alltag/anziehen.html): Anziehen wird jeden Morgen zum Kampf? So haben wir es bei Autismus und ADHS entschärft: Klappplan, feste Reihenfolge, bereitgelegte Kleidung und viel Zeit.
+- [Medienzeit bei Autismus und ADHS – ehrlich aus unserem Alltag](https://autismus-adhs-alltag.de/alltag/medien.html): Wie viel Bildschirm ist okay? Medienzeiten bei Autismus und ADHS zwischen pädagogischem Anspruch und dem, was unserem Sohn wirklich hilft.
+- [Meltdown bei Autismus: Was tun? Anzeichen und Hilfe](https://autismus-adhs-alltag.de/alltag/meltdown.html): Meltdown oder Wutanfall? Wie wir Frühwarnzeichen bei Autismus erkennen, was im Moment hilft, was nicht – und warum ein Rückzugsort so viel verändert hat.
+- [Morgenroutine bei Autismus und ADHS – ruhig aus dem Haus](https://autismus-adhs-alltag.de/alltag/morgenroutine.html): Jeden Morgen Stress? Unsere Morgenroutine bei Autismus und ADHS: feste Abläufe, immer gleiches Frühstück, Ruhe statt Gespräche – so kommen wir ruhiger aus dem Haus.
+- [Nach der Schule erschöpft: Nachmittagsroutine bei Autismus](https://autismus-adhs-alltag.de/alltag/nachmittag.html): Nach der Schule geht nichts mehr? Unsere Nachmittagsroutine bei Autismus und ADHS: erst Erholung, dann Anforderungen – mit Ruhephasen und Lärmampel.
+- [Rückzugsort für Kinder mit Autismus zu Hause einrichten](https://autismus-adhs-alltag.de/alltag/rueckzug.html): Wie wir für unseren Sohn einen Rückzugsort gegen Reizüberflutung geschaffen haben – ein Ort, an dem er Pause machen darf, ohne sich zu erklären.
+- [Übergänge bei Autismus: Wechsel ohne Eskalation schaffen](https://autismus-adhs-alltag.de/alltag/uebergaenge.html): Vom Spielen zum Essen, vom Haus ins Auto: Wie wir Übergänge bei Autismus und ADHS mit Ankündigung, Countdown und Timer entschärfen.
 
 ### Schule
 
-- [Hausaufgaben – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/schule/hausaufgaben.html): Wie wir mit Finn Hausaufgaben bewältigen und welche individuellen Lösungen für autistische Kinder funktionieren können.
-- [Nachbesprechungen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/schule/nachbesprechung.html): Wie der regelmäßige Austausch mit Finns Lehrerin funktioniert und warum kollegialer Dialog so wichtig ist.
-- [Outing in der Schule – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/schule/outing.html): Wie Finn sich in der ersten Klasse vor seinen Mitschülern geoutet hat – und warum es die richtige Entscheidung war.
-- [Outing in der Schule – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/schule/rueckzug.html): Wie Finn sich in der ersten Klasse vor seinen Mitschülern geoutet hat – und warum es die richtige Entscheidung war.
-- [Schulbegleitung – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/schule/schulbegleitung-morgen.html): Wie wir eine Schulbegleitung für Finn organisiert haben und warum feste Routinen beim Bringen und Abholen so wichtig sind.
-- [Zusammenarbeit mit Lehrkräften – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/schule/lehrer.html): Wie die enge Zusammenarbeit mit Finns Lehrerin funktioniert und warum sie als Fürsprecherin so wichtig ist.
+- [Autismus in der Klasse erklären: Outing in der 1. Klasse](https://autismus-adhs-alltag.de/schule/outing.html): Wie Finn sich in der ersten Klasse vor seinen Mitschülern geoutet hat, wie wir es mit der Therapeutin vorbereitet haben – und warum es richtig war.
+- [Autismus in der Schule: Wenn es zu viel wird – Notfall-Routine](https://autismus-adhs-alltag.de/schule/rueckzug.html): Was Finn in der Schule darf, wenn es zu viel wird: Nebenraum, Kopfhörer, Karten ziehen, Sport freiwillig. Unsere Notfall-Routine mit Nachteilsausgleich.
+- [Elterngespräch Schule bei Autismus: regelmäßig austauschen](https://autismus-adhs-alltag.de/schule/nachbesprechung.html): Wie der regelmäßige Austausch mit Finns Lehrerin funktioniert: kurz, sachlich, ohne Schuldzuweisung – und warum er für Kinder mit Autismus so wichtig ist.
+- [Hausaufgaben bei Autismus und ADHS: weniger Streit](https://autismus-adhs-alltag.de/schule/hausaufgaben.html): Hausaufgaben enden jeden Tag im Streit? Was bei unserem Sohn mit Autismus und ADHS hilft: weniger Umfang, feste Abläufe und erlaubter Abbruch.
+- [Schulbegleitung bei Autismus: Erfahrungen und Routinen](https://autismus-adhs-alltag.de/schule/schulbegleitung-morgen.html): Wie wir eine Schulbegleitung für Finn organisiert haben und warum feste Routinen beim Bringen und Abholen für Kinder mit Autismus so wichtig sind.
+- [Zusammenarbeit mit Lehrkräften bei Autismus – so klappt es](https://autismus-adhs-alltag.de/schule/lehrer.html): Wie die enge Zusammenarbeit mit Finns Lehrerin funktioniert, was wir absprechen und warum sie als Fürsprecherin für ein Kind mit Autismus so wichtig ist.
 
 ### Für Eltern selbst
 
-- [Erschöpfung erkennen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/eltern/erschoepfung.html): Warum Kraftmanagement bei Autismus und ADHS überlebenswichtig ist: Unsere Strategien gegen Erschöpfung und Überforderung.
-- [Hilfe annehmen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/eltern/hilfe-annehmen.html): Warum es so schwer ist, Hilfe anzunehmen – und warum sie trotzdem überlebenswichtig ist.
-- [Schichtarbeit und Familie – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/eltern/schichtarbeit.html): Wenn zwei Hochstress-Systeme aufeinandertreffen: Wie wir mit Schichtarbeit und besonderem Kind umgehen.
-- [Schuldgefühle – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/eltern/schuldgefuehle.html): Wenn man es besser machen will – aber es nicht kann: Über Schuldgefühle, Verständnis und den Weg zu mehr Selbstwirksamkeit.
-- [Zusammenhalt – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/eltern/partnerschaft.html): Wie wir als Eltern mit unterschiedlichen Meinungen umgehen und warum Zusammenhalt wichtiger ist als Recht haben.
+- [Autismus und ADHS: Ein Jahr später – was sich verändert hat](https://autismus-adhs-alltag.de/eltern/ein-jahr-spaeter.html): Ein Jahr nach dem Start dieser Seite: Was bei Finn mit Autismus und ADHS besser geworden ist, was schwerer wurde – Schule, Begleitung, Geschwister, Freunde.
+- [Diagnose Autismus und ADHS: unser Weg – früh abklären](https://autismus-adhs-alltag.de/eltern/diagnose.html): Wie Finns Autismus- und ADHS-Diagnose zustande kam: früh abgeklärt schon in der Kita, an zwei Stellen geprüft – und was danach mit der Bürokratie begann.
+- [Erschöpft als Eltern eines Kindes mit Autismus oder ADHS](https://autismus-adhs-alltag.de/eltern/erschoepfung.html): Wenn die Kraft nicht mehr reicht: Woran wir Erschöpfung bei uns erkennen und wie wir als Eltern eines Kindes mit Autismus und ADHS Kraft einteilen.
+- [Hilfe annehmen als Eltern eines autistischen Kindes](https://autismus-adhs-alltag.de/eltern/hilfe-annehmen.html): Warum es so schwerfällt, Hilfe anzunehmen – und warum sie für Familien mit Autismus und ADHS trotzdem überlebenswichtig ist. Unsere Erfahrungen.
+- [Partnerschaft und Autismus: Zusammenhalt als Eltern](https://autismus-adhs-alltag.de/eltern/partnerschaft.html): Wenn ihr euch als Eltern uneinig seid: Wie wir mit unterschiedlichen Meinungen umgehen und warum Zusammenhalt wichtiger ist als Recht haben.
+- [Pflegegrad, Schulbegleitung, Anträge bei Autismus: Erfahrung](https://autismus-adhs-alltag.de/eltern/aemter-und-antraege.html): Ämter und Anträge bei Autismus und ADHS: Pflegegrad, Schulbegleitung, Entlastung – was wir erlebt haben und warum gute Ordnung bei den Unterlagen alles ist.
+- [Schichtarbeit und Kind mit Autismus – wie wir es schaffen](https://autismus-adhs-alltag.de/eltern/schichtarbeit.html): Schichtdienst trifft besonderes Kind: Wie wir als Familie mit Schichtarbeit und einem Kind mit Autismus und ADHS umgehen – ehrlich erzählt.
+- [Schuldgefühle als Eltern bei Autismus und ADHS](https://autismus-adhs-alltag.de/eltern/schuldgefuehle.html): Wenn man es besser machen will – aber es nicht kann: Über Schuldgefühle als Eltern, Verständnis für sich selbst und den Weg zu mehr Selbstwirksamkeit.
 
 ### Soziales Miteinander
 
-- [Freunde finden – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/soziales/freunde.html): Zwischen Kontaktfreude, Überforderung und klaren Regeln: Wie Freundschaften bei Autismus entstehen und wachsen.
-- [Geburtstage strukturieren – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/soziales/kindergeburtstage.html): Wie wir Geburtstage bei Autismus und ADHS strukturieren: Social Stories, klare Abläufe und kleine Feiern statt Überforderung.
-- [Geschwister verstehen Autismus – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/soziales/geschwister.html): Wenn Nähe wächst und Aufsicht trotzdem notwendig bleibt: Geschwisterbeziehungen im Autismus-Kontext.
-- [Mit dem Flugzeug fliegen - Begleitgeschichte](https://autismus-adhs-alltag.de/soziales/social-story-fliegen.html)
-- [Unser Durchbruch: Begleitgeschichten – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/soziales/social-stories-durchbruch.html): Wie strukturierte Begleitgeschichten Finn geholfen haben, neue Situationen zu verstehen und zu meistern. Ein Erfahrungsbericht über unseren größten Durchbruch.
-- [Wenn Familie es nicht versteht – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/soziales/familie.html): Wie wir mit fehlendem Verständnis im Familienumfeld umgehen: Aufklärung, Geduld und klare Grenzen bei Autismus und ADHS.
-- [Öffentliche Situationen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/soziales/oeffentlichkeit.html): Zwischen Reizüberflutung, Vorurteilen und guten Lösungen: Wie wir öffentliche Situationen mit Finn meistern.
+- [Autismus in der Öffentlichkeit: Reizüberflutung und Blicke](https://autismus-adhs-alltag.de/soziales/oeffentlichkeit.html): Zwischen Reizüberflutung, Vorurteilen und guten Lösungen: Wie wir Einkaufen, Stadtbummel und volle Orte mit unserem Sohn meistern.
+- [Freunde finden mit Autismus – wie Freundschaften wachsen](https://autismus-adhs-alltag.de/soziales/freunde.html): Zwischen Kontaktfreude, Überforderung und klaren Regeln: Wie Freundschaften bei Autismus entstehen und wachsen – aus unserem Familienalltag.
+- [Geschwister von Kindern mit Autismus – Nähe und Aufsicht](https://autismus-adhs-alltag.de/soziales/geschwister.html): Wie Geschwister Autismus erleben: Wenn Nähe wächst und Aufsicht trotzdem nötig bleibt – ehrlich erzählt aus unserer Familie.
+- [Kindergeburtstag bei Autismus: entspannt feiern mit Plan](https://autismus-adhs-alltag.de/soziales/kindergeburtstage.html): Wie wir Geburtstage bei Autismus und ADHS planen: Begleitgeschichte vorab, klarer Ablauf und kleine Feiern statt Überforderung.
+- [Social Stories bei Autismus: unser größter Durchbruch](https://autismus-adhs-alltag.de/soziales/social-stories-durchbruch.html): Wie Begleitgeschichten (Social Stories) unserem Sohn geholfen haben, neue Situationen zu verstehen – unser größter Durchbruch bei Autismus.
+- [Social Story Fliegen – Kind mit Autismus vorbereiten](https://autismus-adhs-alltag.de/soziales/social-story-fliegen.html): Eine Begleitgeschichte zum Vorlesen: vom Flughafen bis zur Landung – damit Kinder mit Autismus wissen, was beim Fliegen auf sie zukommt.
+- [Wenn die Familie Autismus nicht versteht – was uns hilft](https://autismus-adhs-alltag.de/soziales/familie.html): Wie wir mit fehlendem Verständnis bei Großeltern und Verwandten umgehen: Aufklärung, Geduld und klare Grenzen bei Autismus und ADHS.
 
 ### Freizeit und Hobbys
 
-- [Kreative Tätigkeiten – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/hobbys/kreativ.html): Malen, Bauen, Gestalten: Wie kreative Tätigkeiten Finn helfen, seine Welt zu ordnen und auszudrücken.
-- [Medien sinnvoll nutzen – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/hobbys/medien.html): Wie wir Medien gezielt einsetzen, um Finns Wissbegier zu fördern: Von Cleopatra über Ägypten bis zur griechischen Mythologie.
-- [Spezialinteressen fördern – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/hobbys/spezialinteressen.html): Wie wir Finns Spezialinteressen fördern: Von Drucksaugpumpen über Experimente bis zu symmetrischen Bauwerken aus Hunderten Holzbausteinen.
-- [Sport & Bewegung – Autismus & ADHS im Alltag](https://autismus-adhs-alltag.de/hobbys/sport.html): Warum klassische Sportangebote oft nicht passen – und wie wir für Finn trotzdem Bewegung gefunden haben, die funktioniert.
+- [Kreativ sein mit Autismus: Malen, Bauen, Gestalten](https://autismus-adhs-alltag.de/hobbys/kreativ.html): Malen, Bauen, Gestalten: Wie kreative Tätigkeiten unserem Sohn mit Autismus und ADHS helfen, seine Welt zu ordnen und auszudrücken.
+- [Medien sinnvoll nutzen bei Autismus – Wissen statt Daddeln](https://autismus-adhs-alltag.de/hobbys/medien.html): Wie wir Medien gezielt einsetzen, um Finns Wissbegier zu fördern: von Kleopatra über Ägypten bis zur griechischen Mythologie.
+- [Spezialinteressen bei Autismus fördern – unsere Erfahrung](https://autismus-adhs-alltag.de/hobbys/spezialinteressen.html): Wie wir Finns Spezialinteressen fördern: von Drucksaugpumpen über Experimente bis zu symmetrischen Bauwerken aus Hunderten Holzbausteinen.
+- [Sport für Kinder mit Autismus und ADHS: Was passt?](https://autismus-adhs-alltag.de/hobbys/sport.html): Warum klassische Sportangebote oft nicht passen – und wie wir für unseren Sohn mit Autismus und ADHS trotzdem Bewegung gefunden haben, die funktioniert.
 
 ### Leseproben
 
@@ -80,7 +83,6 @@ Die Seite ersetzt keine Diagnose oder Therapie. Sie zeigt, was im Familienalltag
 
 ### Weitere Seiten
 
-- [Downloads - Autismus Alltags-Hilfen](https://autismus-adhs-alltag.de/downloads.html): Praxiserprobte Hilfen für Alltag & Schule. Tagesstruktur, Begleitgeschichten, Hausaufgaben-Guides & professionelle Lehrer-Materialien.
-- [Praxis-Guides für Lehrkräfte](https://autismus-adhs-alltag.de/lehrer.html): Professionelle Materialien für Lehrkräfte – Strukturpläne, Elterngespräche, Beobachtungsbögen, Klassenstart.
+- [Hilfen bei Autismus & ADHS: Tagespläne, Social Stories & mehr](https://autismus-adhs-alltag.de/downloads.html): Praxiserprobte Hilfen für Alltag & Schule. Tagesstruktur, Begleitgeschichten, Hausaufgaben-Guides & professionelle Lehrer-Materialien.
 - [Schulstart-Guide - Kostenloses Schnupper-PDF | Autismus-ADHS](https://autismus-adhs-alltag.de/schulstart-guide-KURZVERSION.html)
-- [Über uns – Paul und Elisabeth](https://autismus-adhs-alltag.de/ueberuns.html): Paul (Intensivpfleger) und Elisabeth (Grundschullehrerin) – Eltern von Finn (7, Autismus & ADHS). Ehrliche Einblicke aus dem echten Familienalltag. Keine Theorie, sondern gelebte Erfahrung.
+- [Über uns – Familie mit Kind mit Autismus und ADHS](https://autismus-adhs-alltag.de/ueberuns.html): Paul (Intensivpfleger) und Elisabeth (Grundschullehrerin) – Eltern von Finn (7, Autismus & ADHS). Ehrliche Einblicke aus dem echten Familienalltag. Keine Theorie, sondern gelebte Erfahrung.
