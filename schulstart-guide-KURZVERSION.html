@@ -8,7 +8,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Schulstart-Guide - Kostenloses Schnupper-PDF | Autismus-ADHS-Alltag</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Crimson+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="/fonts/fonts.css" rel="stylesheet">
     <style>
         :root {
             --color-primary: #2D5F5D;
@@ -196,7 +196,7 @@
 
         .checklist-preview {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
             gap: 1rem;
             margin: 1.5rem 0;
         }
@@ -675,5 +675,12 @@
             });
         });
     </script>
+<!-- RECHTSFUSS -->
+<nav aria-label="Rechtliches" style="text-align:center;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.9rem;padding:22px 12px 30px;line-height:2">
+<a href="/" style="color:#2c5f7c;margin:0 8px">Startseite</a>
+<a href="/impressum.html" style="color:#2c5f7c;margin:0 8px">Impressum</a>
+<a href="/datenschutz.html" style="color:#2c5f7c;margin:0 8px">Datenschutz</a>
+<a href="/cookies.html" style="color:#2c5f7c;margin:0 8px">Cookies</a>
+</nav>
 </body>
 </html>
