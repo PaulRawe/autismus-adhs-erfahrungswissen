@@ -6,7 +6,7 @@ Läuft automatisch nach jedem Push (.github/workflows/geo.yml). Macht zwei Dinge
 
 1. Jede indexierbare Seite bekommt einen Steckbrief für Maschinen (JSON-LD, Block mit data-geo="familie"):
    Website, die Autoren mit ihrer Erfahrung (wie auf der Seite „Über uns“) und die Seite selbst als Erfahrungsartikel mit
-   Überschrift, Beschreibung, Bild und Datum der letzten echten Änderung (Bot-Commits zählen nicht). Seiten, deren Überschrift
+   Überschrift, Beschreibung, Bild und Datum der letzten echten Änderung (nur Text, siehe seiten_datum.py). Seiten, deren Überschrift
    eine Frage ist, werden zusätzlich als Frage mit Antwort markiert. Vorhandene Angaben bleiben unverändert;
    der Block wird bei jedem Lauf ersetzt, nie doppelt eingefügt. Weiterleitungen und noindex-Seiten bleiben unberührt.
 2. llms.txt wird neu gebaut: Kopf aus scripts/llms_kopf.md (von Hand) + automatisch alle Seiten mit Beschreibung.
@@ -19,6 +19,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
@@ -29,7 +30,6 @@ BASE = KONFIG["adresse"]
 SITE_ID = BASE + "/#website"
 AUS_ORDNER = {".git", ".github", "includes", "preview", "node_modules", "scripts", "bilder", "css", "js", "_etsy"}
 AUS_NAMEN = {"404.html", "sitemap.html", "cookie-banner.html", "sticky-button.html"}
-BOTS = {"github actions", "github-actions", "github-actions[bot]"}
 NOINDEX = re.compile(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', re.I)
 WEITERLEITUNG = re.compile(r'<meta\s+http-equiv=["\']refresh', re.I)
 GEO_RE = re.compile(r'\s*<script type="application/ld\+json" data-geo="familie">.*?</script>', re.S)
@@ -42,22 +42,13 @@ WEBSITE = {"@type": "WebSite", "@id": SITE_ID, "name": KONFIG["name"], "url": BA
 
 
 def git_daten() -> dict:
+    """Datum der letzten echten Textänderung je Seite – gleiche Regel wie die Sitemap (29.12.2026)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import seiten_datum
     try:
-        out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "--format=@@%an|%cs", "--name-only"], cwd=REPO,
-                             capture_output=True, text=True, check=True, encoding="utf-8").stdout
+        return seiten_datum.daten()
     except (subprocess.CalledProcessError, FileNotFoundError):
         return {}
-    mensch, egal, autor, tag = {}, {}, "", ""
-    for z in out.splitlines():
-        if z.startswith("@@"):
-            autor, tag = z[2:].rsplit("|", 1)
-            continue
-        z = z.strip()
-        if z:
-            egal.setdefault(z, tag)
-            if autor.strip().lower() not in BOTS:
-                mensch.setdefault(z, tag)
-    return {p: mensch.get(p) or egal[p] for p in egal}
 
 
 def seiten() -> list[str]:
